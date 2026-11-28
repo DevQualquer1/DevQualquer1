@@ -1,8 +1,9 @@
-# Olá! 👋
 
-🇧🇷 Sou um estudante brasileiro de tecnologia, atualmente focado em programação competitiva. Tenho interesse em Inteligência Artificial e Cybersecurity, áreas que pretendo explorar futuramente.
+# Hi there! 👋
 
-## Tecnologias
+🇧🇷 I'm a Brazilian technology student currently focused on competitive programming. I'm also interested in Artificial Intelligence and Cybersecurity, which I plan to explore further in the future.
+
+## Tech Stack
 
 <div>
   <img src="https://icon.icepanel.io/Technology/svg/C.svg" width="40" alt="C"/>
@@ -13,16 +14,10 @@
   <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
 </div>
 
-## Contato
+## Contact
 
-<a href="https://discord.com/users/1010715349282463754">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"/>
-</a>
-<a href="mailto:elielbritsa@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-## GitHub
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1010715349282463754)
+[![Gmail](https://img.shields.io/badge/Gmail-white?style=for-the-badge&logo=gmail&logoColor=red)](mailto:elielbritsa@gmail.com)
 
 <div align="center">
   <img height="160" src="https://streak-stats.demolab.com/?user=DevQualquer1&theme=dark&hide_border=true&background=0D1117&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00&sideLabels=FF8C00&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Streak"/>
