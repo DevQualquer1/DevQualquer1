@@ -1,5 +1,4 @@
-
-# Hi there! 👋
+# Hi ther! 👋
 
 🇧🇷 I'm a Brazilian technology student currently focused on competitive programming. I'm also interested in Artificial Intelligence and Cybersecurity, which I plan to explore further in the future.
 
